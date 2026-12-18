@@ -2258,13 +2258,19 @@
         "weekday": 4,
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-18",
+        "weekday": 5,
+        "count": 0,
+        "level": 0
       }
     ],
     "streak": {
       "max": 18
     },
-    "average": "8.04",
+    "average": "8.02",
     "max": 559
   },
-  "fetched_at": "2026-12-17T10:47:32+09:00"
+  "fetched_at": "2026-12-18T09:32:27+09:00"
 }
